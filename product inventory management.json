@@ -1,0 +1,15 @@
+[{
+  "_id": {
+    "$oid": "69b15aac446efab1343503b5"
+  },
+  "name": "Santhosh S",
+  "email": "santhoshsivakumar173@gmail.com",
+  "password": "$2b$10$6RWZx8jwwEZjxugTja3GOe3dEM/m6W5X2ZlIRmtqg1wsKVIZqtdxW",
+  "createdAt": {
+    "$date": "2026-03-11T12:06:04.171Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-11T12:06:04.171Z"
+  },
+  "__v": 0
+}]
